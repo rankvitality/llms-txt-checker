@@ -1,0 +1,37 @@
+{
+  "name": "llms-txt-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to check llms.txt, AI crawler rules, and homepage JSON-LD.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "llms-txt-checker": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test test.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "llms-txt",
+    "seo",
+    "ai-crawlers",
+    "robots-txt",
+    "json-ld",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "RankVitality",
+  "homepage": "https://rankvitality.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rankvitality/llms-txt-checker.git"
+  }
+}
